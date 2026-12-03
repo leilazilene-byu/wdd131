@@ -1,0 +1,526 @@
+:root {
+    --vinho: #722f37;
+    --dourado: #c9a84c;
+    --creme: #faf6f0;
+    --preto: #1a1a1a;
+    --branco: #ffffff;
+
+    --fonte-titulo: "Playfair Display", serif;
+    --fonte-texto: "Raleway", sans-serif;
+    --fonte-destaque: "Great Vibes", cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    background-color: var(--creme);
+    color: var(--preto);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: var(--fonte-titulo);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background-color: var(--vinho);
+    color: var(--branco);
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.identidade h1 {
+    font-size: 2rem;
+}
+
+.identidade p {
+    font-family: var(--fonte-destaque);
+    font-size: 1.8rem;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--branco);
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+#menu {
+    display: none;
+}
+
+.banner {
+    min-height: 550px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ), url("../imagens/banner.webp");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--branco);
+    padding: 30px;
+}
+
+.banner-conteudo {
+    max-width: 800px;
+}
+
+.banner h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: 20px;
+}
+
+.banner p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: var(--dourado);
+    color: var(--preto);
+    padding: 14px 28px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: var(--vinho);
+    color: var(--branco);
+}
+
+.servicos {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.servicos h2 {
+    color: var(--vinho);
+    font-size: 2.5rem;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    background-color: var(--branco);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: var(--vinho);
+    font-size: 1.5rem;
+    margin: 20px 15px 10px;
+}
+
+.card p {
+    padding: 0 20px;
+}
+
+.card a {
+    display: inline-block;
+    color: var(--vinho);
+    font-weight: 700;
+    margin: 20px;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* Sobre nós */
+
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 8%;
+    background-color: var(--branco);
+}
+
+.sobre img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.sobre h2 {
+    color: var(--vinho);
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    margin-bottom: 25px;
+}
+
+/* Galeria */
+
+.galeria {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.galeria h2 {
+    color: var(--vinho);
+    font-size: 2.5rem;
+    margin-bottom: 35px;
+}
+
+.galeria-imagens {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.galeria-imagens img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.galeria-imagens img:hover {
+    transform: scale(1.03);
+}
+
+/* Chamada para contato */
+
+.chamada {
+    background-color: var(--vinho);
+    color: var(--branco);
+    text-align: center;
+    padding: 60px 5%;
+}
+
+.chamada h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.chamada p {
+    margin-bottom: 25px;
+}
+
+.chamada .botao:hover {
+    background-color: var(--branco);
+    color: var(--vinho);
+}
+
+/* Rodapé */
+
+footer {
+    background-color: var(--preto);
+    color: var(--branco);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: var(--dourado);
+    text-decoration: underline;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+
+    .identidade h1 {
+        font-size: 1.6rem;
+    }
+
+    .identidade p {
+        font-size: 1.4rem;
+    }
+
+    #menu {
+        display: block;
+        background: none;
+        border: none;
+        color: var(--branco);
+        font-size: 2rem;
+        cursor: pointer;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    nav.aberto {
+        display: flex;
+    }
+
+    .banner {
+        min-height: 450px;
+        padding: 25px;
+    }
+
+    .banner h2 {
+        font-size: 2rem;
+    }
+
+    .banner p {
+        font-size: 1rem;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 40px 5%;
+    }
+
+    .sobre img {
+        height: 300px;
+    }
+
+    .galeria-imagens {
+        grid-template-columns: 1fr;
+    }
+
+    .servicos h2,
+    .sobre h2,
+    .galeria h2,
+    .chamada h2 {
+        font-size: 1.8rem;
+    }
+
+    .servicos,
+    .galeria,
+    .chamada {
+        padding: 40px 5%;
+    }
+}
+
+
+/* Página de serviços */
+
+.titulo-pagina {
+    background-color: var(--vinho);
+    color: var(--branco);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.titulo-pagina h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 15px;
+}
+
+.titulo-pagina p {
+    font-size: 1.1rem;
+}
+
+/* Botões de filtro */
+
+.filtros {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.filtros button {
+    background-color: var(--dourado);
+    color: var(--preto);
+    border: none;
+    border-radius: 5px;
+    padding: 12px 22px;
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtros button:hover,
+.filtros button.ativo {
+    background-color: var(--vinho);
+    color: var(--branco);
+}
+
+.filtros button:focus-visible {
+    outline: 3px solid var(--vinho);
+    outline-offset: 4px;
+}
+
+
+#lista-servicos {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 380px));
+    justify-content: center;
+}
+
+#lista-servicos .card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width: 768px) {
+    #lista-servicos {
+        grid-template-columns: minmax(0, 380px);
+    }
+}
+
+
+/* Página de contato */
+
+.contato {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 5%;
+    align-items: start;
+}
+
+.informacoes-contato h2,
+#formulario-contato h2 {
+    color: var(--vinho);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.informacoes-contato p {
+    margin-bottom: 25px;
+}
+
+.informacoes-contato img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#formulario-contato {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--branco);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#formulario-contato label {
+    font-weight: 600;
+    color: var(--vinho);
+    margin-bottom: 6px;
+}
+
+#formulario-contato input,
+#formulario-contato select,
+#formulario-contato textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #888;
+    border-radius: 5px;
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+}
+
+#formulario-contato input:focus,
+#formulario-contato select:focus,
+#formulario-contato textarea:focus {
+    outline: 2px solid var(--vinho);
+}
+
+#formulario-contato textarea {
+    resize: vertical;
+}
+
+#formulario-contato button {
+    border: none;
+    cursor: pointer;
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+}
+
+#mensagem-confirmacao {
+    color: var(--vinho);
+    text-align: center;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .contato {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 40px 5%;
+    }
+
+    #formulario-contato {
+        padding: 20px;
+    }
+}

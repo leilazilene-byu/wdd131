@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Momentos Perfeitos | Serviços</title>
+
+        <meta name="description" content="Conheça os serviços de cerimonial, planejamento e organização de casamentos, festas de 15 anos e eventos especiais da Momentos Perfeitos.">      
+        <meta name="author" content="Leila Zilene">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="estilos/estilo.css">
+        <script src="scripts/principal.js" defer></script>
+    </head>
+
+    <body>
+
+        <header>
+            <div class="identidade">
+                <h1>Momentos Perfeitos</h1>
+                <p>Cerimônias e Festas</p>
+            </div>
+
+            <button id="menu" aria-label="Abrir menu"
+                    aria-expanded="false" aria-controls="navegacao">
+                ☰
+            </button>
+
+            <nav id="navegacao">
+                <a href="index.html">Início</a>
+                <a href="servicos.html" aria-current="page">Serviços</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </header>
+
+        <main>
+
+            <section class="titulo-pagina">
+                <h2>Nossos serviços</h2>
+                <p>Celebrações únicas para momentos especiais.</p>
+            </section>
+
+            <section class="servicos">
+
+                <h2>Encontre o serviço ideal para seu evento</h2>
+
+                <div class="filtros">
+                    <button type="button" data-categoria="todos"
+                            class="ativo" aria-pressed="true">
+                        Todos
+                    </button>
+
+                    <button type="button" data-categoria="casamento"
+                            aria-pressed="false">
+                        Casamentos
+                    </button>
+
+                    <button type="button" data-categoria="quinze-anos"
+                            aria-pressed="false">
+                        Festas de 15 anos
+                    </button>
+
+                    <button type="button" data-categoria="eventos"
+                            aria-pressed="false">
+                        Eventos especiais
+                    </button>
+                </div>
+
+                <div class="cards" id="lista-servicos"
+                    aria-live="polite">
+                </div>
+
+            </section>
+
+            <section class="chamada">
+                <h2>Vamos planejar seu evento?</h2>
+
+                <p>Conte conosco para transformar sua celebração
+                    em uma experiência inesquecível.</p>
+
+                <a href="contato.html" class="botao">
+                    Solicite seu orçamento
+                </a>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; <span id="ano"></span> Momentos Perfeitos</p>
+
+            <p>Cerimônias e Festas</p>
+
+            <a href="referencias.html">Referências</a>
+
+            <p id="ultimaModificacao"></p>
+        </footer>
+
+    </body>
+
+</html>
